@@ -1,0 +1,32 @@
+modLoader="javafml"
+loaderVersion="[54,)"
+license="GPL-3.0"
+issueTrackerURL="https://github.com/Celibistrial/freelook/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="Freelook"
+logoFile="assets/freelook/icon.png"
+authors="Celibistrial"
+credits="BoBkiNN, Fourmisain, fantahund, TimDev9492, Siratox, Seeloewen. Ported to Forge 1.21.4."
+displayURL="https://github.com/Celibistrial/freelook"
+displayTest="IGNORE_SERVER_VERSION"
+description='''A mod which allows player to turn their head without changing the direction in which you are moving'''
+
+[[mixins]]
+config="freelook.mixins.json"
+
+[[dependencies.freelook]]
+modId="forge"
+mandatory=true
+versionRange="[54.0.0,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.freelook]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.4,1.22)"
+ordering="NONE"
+side="CLIENT"
